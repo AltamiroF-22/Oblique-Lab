@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p /mnt/c/Users/altam/OneDrive/Documentos/GSAP/canvas/css\nmkdir -p /mnt/c/Users/altam/OneDrive/Documentos/GSAP/canvas/js/core\nmkdir -p /mnt/c/Users/altam/OneDrive/Documentos/GSAP/canvas/js/canvas\nmkdir -p /mnt/c/Users/altam/OneDrive/Documentos/GSAP/canvas/js/animations)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:market.pmnd.rs)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "WebFetch(domain:esm.sh)",
+      "WebFetch(domain:polyhaven.com)",
+      "WebFetch(domain:dl.polyhaven.org)"
+    ]
+  }
+}

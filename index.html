@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OBLIQUE — Creative Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="importmap">
+  {
+    "imports": {
+      "gsap":               "https://esm.sh/gsap@3.12.5",
+      "gsap/ScrollTrigger": "https://esm.sh/gsap@3.12.5/ScrollTrigger",
+      "gsap/Draggable":     "https://esm.sh/gsap@3.12.5/Draggable",
+      "three":              "https://esm.sh/three@0.162.0",
+      "three/addons/":      "https://esm.sh/three@0.162.0/examples/jsm/",
+      "matter-js":          "https://esm.sh/matter-js@0.19.0",
+      "lenis":              "https://esm.sh/@studio-freight/lenis@1.0.42"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ─── LOADER ──────────────────────────────── -->
+  <div id="loader">
+    <div id="loader-name">OBLIQUE</div>
+    <div id="loader-counter"><span id="loader-num">0</span><span>%</span></div>
+    <div id="loader-progress"><div id="loader-bar"></div></div>
+  </div>
+
+  <!-- ─── CURSOR ──────────────────────────────── -->
+  <div id="cur-dot"></div>
+  <div id="cur-ring"></div>
+
+  <!-- ─── NAV ────────────────────────────────── -->
+  <nav id="nav">
+    <a href="#" id="nav-logo">OBLIQUE</a>
+    <div id="nav-links">
+      <a href="#work"    class="nav-link magnetic">Work</a>
+      <a href="#webgl"   class="nav-link magnetic">Studio</a>
+      <a href="#contact" class="nav-link magnetic">Contact</a>
+    </div>
+  </nav>
+
+  <!-- ─── HERO ────────────────────────────────── -->
+  <section id="hero">
+    <div id="hero-canvas-wrap"></div>
+    <div id="hero-content">
+      <p id="hero-eyebrow">Creative Studio — Est. 2024</p>
+      <h1 id="hero-title">
+        <span class="clip-wrap"><span class="clip-inner">OBLIQUE</span></span>
+      </h1>
+      <div id="hero-tagline">
+        <span class="clip-wrap"><span class="clip-inner dm-italic">Studio</span></span>
+      </div>
+      <p id="hero-sub">We shape digital experiences<br>that transcend the expected.</p>
+      <div id="hero-cta">
+        <a href="#work" class="btn-primary magnetic">View Work</a>
+        <div id="hero-scroll-hint">
+          <span>Scroll</span>
+          <div id="hero-scroll-line"></div>
+        </div>
+      </div>
+    </div>
+    <div id="hero-meta">
+      <span>2024</span>
+      <span>Global</span>
+    </div>
+  </section>
+
+  <!-- ─── MARQUEE ──────────────────────────────── -->
+  <div id="marquee-wrap">
+    <div id="marquee-track">
+      <span>Motion Design</span><span class="sep">·</span>
+      <span>WebGL</span><span class="sep">·</span>
+      <span>Creative Dev</span><span class="sep">·</span>
+      <span>Interactive</span><span class="sep">·</span>
+      <span>Immersive</span><span class="sep">·</span>
+      <span>Motion Design</span><span class="sep">·</span>
+      <span>WebGL</span><span class="sep">·</span>
+      <span>Creative Dev</span><span class="sep">·</span>
+      <span>Interactive</span><span class="sep">·</span>
+      <span>Immersive</span><span class="sep">·</span>
+    </div>
+  </div>
+
+  <!-- ─── MANIFESTO ────────────────────────────── -->
+  <section id="manifesto">
+    <div id="manifesto-inner">
+      <p id="manifesto-text">We craft digital experiences that move people. Our work lives at the intersection of technology and art — where code becomes poetry and motion becomes language.</p>
+    </div>
+  </section>
+
+  <!-- ─── WORK ─────────────────────────────────── -->
+  <section id="work">
+    <div id="work-header">
+      <span class="label">Selected Work</span>
+      <span class="label">03</span>
+    </div>
+    <div id="work-list">
+
+      <div class="work-item">
+        <span class="work-num">01</span>
+        <div class="work-body">
+          <h3 class="work-title">Parallax World</h3>
+          <p class="work-cat">WebGL / Creative Dev</p>
+        </div>
+        <span class="work-year">2024</span>
+        <div class="work-visual">
+          <div class="work-visual-fill" style="background:linear-gradient(135deg,#c8ff00,#1a1a2e)"></div>
+        </div>
+      </div>
+
+      <div class="work-item">
+        <span class="work-num">02</span>
+        <div class="work-body">
+          <h3 class="work-title">Kinetic Type</h3>
+          <p class="work-cat">Motion / Typography</p>
+        </div>
+        <span class="work-year">2024</span>
+        <div class="work-visual">
+          <div class="work-visual-fill" style="background:linear-gradient(135deg,#ff006e,#050507)"></div>
+        </div>
+      </div>
+
+      <div class="work-item">
+        <span class="work-num">03</span>
+        <div class="work-body">
+          <h3 class="work-title">Gravity Fields</h3>
+          <p class="work-cat">Physics / Interaction</p>
+        </div>
+        <span class="work-year">2024</span>
+        <div class="work-visual">
+          <div class="work-visual-fill" style="background:linear-gradient(135deg,#8b5cf6,#1e1b4b)"></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ─── PHYSICS ───────────────────────────────── -->
+  <section id="physics">
+    <div id="physics-sticky">
+      <canvas id="physics-canvas"></canvas>
+      <div id="physics-label">
+        <span>Drag</span>
+        <span>&amp;</span>
+        <span>Play</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── WEBGL / CAPABILITIES ────────────────── -->
+  <section id="webgl">
+    <div id="webgl-sticky">
+      <div id="webgl-canvas-wrap"></div>
+      <div id="webgl-content">
+        <div id="webgl-header">
+          <span class="label">Capabilities</span>
+          <span class="label">04</span>
+        </div>
+        <h2 id="webgl-heading">
+          <span class="clip-wrap"><span class="clip-inner">Motion.</span></span>
+          <span class="clip-wrap"><span class="clip-inner dm-italic">Physics.</span></span>
+          <span class="clip-wrap"><span class="clip-inner">WebGL.</span></span>
+        </h2>
+        <div id="webgl-services">
+          <div class="service-row">
+            <span class="service-num">01</span>
+            <span class="service-name">Interactive WebGL</span>
+            <span class="service-tag">Three.js / GLSL</span>
+          </div>
+          <div class="service-row">
+            <span class="service-num">02</span>
+            <span class="service-name">Motion Design</span>
+            <span class="service-tag">GSAP / CSS</span>
+          </div>
+          <div class="service-row">
+            <span class="service-num">03</span>
+            <span class="service-name">Physics Simulation</span>
+            <span class="service-tag">Matter.js / Canvas</span>
+          </div>
+          <div class="service-row">
+            <span class="service-num">04</span>
+            <span class="service-name">Creative Development</span>
+            <span class="service-tag">Vanilla ESM</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CONTACT ──────────────────────────────── -->
+  <section id="contact">
+    <div id="contact-inner">
+
+      <div id="contact-top">
+        <span class="label">Contact</span>
+        <span id="contact-status">
+          <span class="status-dot"></span>Open for projects
+        </span>
+      </div>
+
+      <a href="mailto:hello@oblique.studio" id="contact-email" class="magnetic">
+        <span class="clip-wrap"><span class="clip-inner">hello@oblique.studio</span></span>
+        <span id="contact-arrow-wrap">
+          <span id="contact-arrow">↗</span>
+        </span>
+      </a>
+
+      <div id="contact-bottom">
+        <span>Worldwide</span>
+        <span>·</span>
+        <span>Creative Studio</span>
+        <span>·</span>
+        <span>Est. 2024</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ───────────────────────────────── -->
+  <footer id="footer">
+    <div id="footer-canvas-wrap"></div>
+    <div id="footer-inner">
+      <div id="footer-top">
+        <span id="footer-brand">OBLIQUE</span>
+        <span id="footer-tagline" class="dm-italic">Motion. Physics. WebGL.</span>
+      </div>
+      <div id="footer-bottom">
+        <span>© 2024 Oblique Studio</span>
+        <div id="footer-links">
+          <a href="#" class="footer-link magnetic">Instagram</a>
+          <a href="#" class="footer-link magnetic">Behance</a>
+          <a href="#" class="footer-link magnetic">GitHub</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
